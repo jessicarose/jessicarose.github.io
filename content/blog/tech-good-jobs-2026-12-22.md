@@ -264,10 +264,6 @@ Kenya $112,350
    - 5+ years of relevant, hands-on experience in the Android ecosystem
 
 
-### Remote NL or Hybrid Amsterdam [Coordinator at Commons Caretakers](https://www.commonscaretakers.com/services/work-with-us-coordinator.html)
-[NLNet Foundation](https://nlnet.nl) funds projects that help fix the internet through open hardware, open software, open standards, open science and open data
-
-
 ### Rotterdam [Senior Solution Architect](https://theoceancleanup.com/careers/jobs/senior-solution-architect/)
 [Ocean Cleanup](https://theoceancleanup.com) a Dutch nonprofit organization based in the Netherlands that develops technologies intended to reduce plastic pollution in oceans and rivers
 
