@@ -76,7 +76,8 @@
         <section class="recent-posts sectionstyle" id="blog-bumper">
             <h2>Recent Blog Posts</h2>
             <div class="posts preview-posts">
-                {% for page in blog_section.pages %}
+                {% for page in blog_section.pages | sort(attribute="date") | reverse %}
+                {% if loop.index <= 3 %}
                 <article class="post-preview">
                     <h3><a href="{{ page.permalink }}">{{ page.title }}</a></h3>
                     <time datetime="{{ page.date }}">{{ page.date | date(format="%B %d, %Y") }}</time>
@@ -84,6 +85,7 @@
                     <p>{{ page.description }}</p>
                     {% endif %}
                 </article>
+                {% endif %}
                 {% endfor %}
             </div>
          <!--<a href="/blog/" class="view-all squarelink">View all posts →</a>-->   
